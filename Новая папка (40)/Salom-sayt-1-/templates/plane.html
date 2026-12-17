@@ -1,0 +1,117 @@
+{% extends 'base.html'%}
+
+{% block content %}
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plane Cards</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f4f8;
+    padding: 40px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card h2 {
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+.card button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.card button:hover {
+    background: #0056b3;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600" alt="Boeing">
+        <div class="card-content">
+            <h2>Boeing 747</h2>
+            <p>Katta yo'lovchi samolyoti. Uzoq masofalarga parvoz qilish uchun mo'ljallangan.</p>
+            <button>Batafsil</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1542296332-2e4473faf563?w=600" alt="Airbus">
+        <div class="card-content">
+            <h2>Airbus A380</h2>
+            <p>Dunyodagi eng katta yo'lovchi samolyotlaridan biri.</p>
+            <button>Batafsil</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1474302770737-173ee21bab63?w=600" alt="Private Plane">
+        <div class="card-content">
+            <h2>Private Jet</h2>
+            <p>Shaxsiy sayohatlar va biznes safarlari uchun qulay samolyot.</p>
+            <button>Batafsil</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
+
+{% endblock %}
